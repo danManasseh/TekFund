@@ -22,6 +22,9 @@ class AdminSeeder extends Seeder
             'phone_number' =>'0542754418',
             'username' => 'admin101',
             'role'=>('2'),
+            'campaign_num' => 0,
+            'comments_num' => 0,
+            'contribution_num' => 0,
         ]);
 
         

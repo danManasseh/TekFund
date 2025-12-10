@@ -8,7 +8,7 @@
 - Run `npm install`
 - Run `npm run dev`
 - Run `cp .env.example .env`
-- Run `php artisan generate:key`
+- Run `php artisan key:generate`
 - Go to the env file and enter the name and password of your database eg. 'DB_DATABASE: Tekfund', 'DB_USERNAME: Root', 'DB_PASSWORD: mysql123'
 - Run `php artisan migrate --seed`
 - Finally run `php artisan serve` to run the project in your localhost.
